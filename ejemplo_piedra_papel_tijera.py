@@ -33,6 +33,6 @@ class Juego(KnowledgeEngine):
 
 motor=Juego()
 motor.reset()
-motor.declare(Jugador(tirada='tijera'))
+motor.declare(Jugador(tirada='papel'))
 motor.declare(Computadora(tirada='piedra'))
 motor.run()
